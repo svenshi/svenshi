@@ -37,6 +37,23 @@ At the moment, my public work is centered on **OxiDNS**: a programmable DNS engi
 - A product-minded approach to operator experience: configuration, logs, deployment, and recovery matter.
 - Willingness to cross layers when needed: Rust core, Java backend, shell automation, RouterOS / OpenWrt integration, and UI glue.
 
+## 💼 Open to Opportunities
+
+I'm currently exploring new opportunities in **backend engineering, infrastructure, networking**, and **Rust-related systems engineering**.
+
+My professional background is primarily in backend engineering, while my open-source work around [OxiDNS](https://github.com/svenshi/oxidns) has led me deeper into Rust, DNS, async networking, Linux, OpenWrt / RouterOS integration, and infrastructure tooling.
+
+I'm especially interested in teams working on:
+
+- Backend and infrastructure engineering
+- Networking and distributed systems
+- Developer / operator tooling
+- Rust-based systems and network software
+
+If my work or experience looks relevant to your team, feel free to reach out:
+
+📫 **[isvenshi@gmail.com](mailto:isvenshi@gmail.com)**
+
 ## 🧭 Open Source Direction
 
 ```text
