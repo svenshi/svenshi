@@ -1,24 +1,37 @@
-# Sven Shi
+<h1 align="center">Sven Shi</h1>
 
-**Network & Backend Engineer · Open Source Maintainer**
+<p align="center">
+  <strong>Network &amp; Backend Engineer</strong><br />
+  <em>Building reliable, high-performance infrastructure.</em>
+</p>
 
-I build high-performance networking tools and reliable backend systems, with a focus on Rust, DNS, and practical infrastructure.
+<p align="center">
+  Rust · Java · DNS · Linux
+</p>
 
-## OxiDNS
+---
 
-[**OxiDNS**](https://github.com/svenshi/oxidns) is my main open-source project: a high-performance, programmable DNS engine written in Rust, with composable policy pipelines.
+## ⬡ OxiDNS
 
-[![GitHub stars](https://img.shields.io/github/stars/svenshi/oxidns?style=social)](https://github.com/svenshi/oxidns/stargazers)
-[Documentation](https://oxidns.org)
+**High-performance, programmable DNS engine written in Rust.**
+
+Flexible DNS policy orchestration, routing integration, and performance-oriented networking.
+
+[![GitHub stars](https://img.shields.io/github/stars/svenshi/oxidns?style=flat-square&logo=github&color=0ea5e9)](https://github.com/svenshi/oxidns/stargazers)
+[![Latest release](https://img.shields.io/github/v/release/svenshi/oxidns?style=flat-square&color=0ea5e9)](https://github.com/svenshi/oxidns/releases/latest)
+
+[GitHub](https://github.com/svenshi/oxidns) · [Documentation](https://oxidns.org) · [Releases](https://github.com/svenshi/oxidns/releases)
 
 ### Ecosystem
 
-- [luci-app-oxidns](https://github.com/svenshi/luci-app-oxidns) — OpenWrt management
-- [oxidns-bypass](https://github.com/svenshi/oxidns-bypass) — RouterOS traffic bypass and policy routing
-- [oxidns-build-template](https://github.com/svenshi/oxidns-build-template) — Repeatable builds and distribution
+| Project | Description |
+| --- | --- |
+| [luci-app-oxidns](https://github.com/svenshi/luci-app-oxidns) | OpenWrt management |
+| [oxidns-bypass](https://github.com/svenshi/oxidns-bypass) | RouterOS policy routing |
+| [oxidns-build-template](https://github.com/svenshi/oxidns-build-template) | Build &amp; distribution |
 
-## Focus
+---
 
-Rust · Java / Spring Boot · DNS · Network Systems · Linux · OpenWrt · RouterOS
-
-**Contact:** [isvenshi@gmail.com](mailto:isvenshi@gmail.com)
+<p align="center">
+  <a href="mailto:isvenshi@gmail.com">Email</a> · <a href="https://oxidns.org">OxiDNS.org</a>
+</p>
